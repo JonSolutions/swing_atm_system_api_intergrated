@@ -3,6 +3,7 @@ package com.josef;
 import javax.swing.*;
 import java.awt.*;
 
+import static com.josef.LoginFrame.First_name;
 import static com.josef.LoginFrame.currentUser_id;
 import static com.josef.MyUtils.*;
 import static josefdeempire.example.spring1.AccountController.currentAccountBalance;
@@ -45,7 +46,7 @@ public class DepositFrame {
         depositFromPanel.setBackground(Color.cyan);
         depositFromPanel.setLayout(new FlowLayout());
         depositFromPanel.setPreferredSize(new Dimension(200, 30));
-        JLabel depositFrom = new JLabel("Hi, _ _ happy transacting!!");
+        JLabel depositFrom = new JLabel("Hi, "+ First_name +" happy transacting!!");
         depositFrom.setFont(new Font("Arial", Font.BOLD, 12));
         depositFrom.setPreferredSize(new Dimension(200, 30));
         depositFrom.setBackground(Color.cyan);
@@ -87,9 +88,9 @@ public class DepositFrame {
                         if (response == JOptionPane.OK_OPTION) {
                             double amount = Double.parseDouble(depositAmountTextField.getText());
                             if(isDepositSuccessful(amount)){
+                                getAccountIdBalance();
                                 String text = "ksh " + depositAmountTextField.getText() + " /= has been deposited to your account successfully!! New account balance is ksh " + currentAccountBalance + " /=";
                                 JOptionPane.showMessageDialog(frame, text, "Transaction Completed!!", JOptionPane.PLAIN_MESSAGE);
-                                getAccountIdBalance();
                                 frame.dispose();
                                 new HomeFrame();
                             }else{

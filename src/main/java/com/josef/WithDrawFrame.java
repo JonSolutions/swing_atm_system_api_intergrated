@@ -2,6 +2,8 @@ package com.josef;
 
 import javax.swing.*;
 import java.awt.*;
+
+import static com.josef.LoginFrame.First_name;
 import static com.josef.MyUtils.*;
 import static josefdeempire.example.spring1.AccountController.currentAccountBalance;
 import static josefdeempire.example.spring1.AccountController.getAccountIdBalance;
@@ -42,7 +44,7 @@ public class WithDrawFrame {
         withdrawToPanel.setBackground(Color.cyan);
         withdrawToPanel.setLayout(new FlowLayout());
         withdrawToPanel.setPreferredSize(new Dimension(400, 30));
-        JLabel withdrawToLabel = new JLabel("Hello, _ _ Happy transacting!!");
+        JLabel withdrawToLabel = new JLabel("Hello, "+ First_name +" Happy transacting!!");
         withdrawToLabel.setPreferredSize(new Dimension(250, 20));
         withdrawToPanel.add(withdrawToLabel);
 

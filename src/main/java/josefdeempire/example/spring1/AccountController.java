@@ -52,15 +52,8 @@ public class AccountController {
         if (matchedAccount != null) {
             currentAccountBalance = matchedAccount.getDouble("account_amount");
             currentAccountId = matchedAccount.getInt("id");
-            // Use balance or pass to GUI
         } else {
             System.out.println("No account found for user ID: " + currentUser_id);
-//
-//            JSONObject firstAccount = jsonArray.getJSONObject(currentUser_id);
-//        currentAccountId = firstAccount.getInt("id");
-//        currentAccountBalance = firstAccount.getDouble("account_amount");
-//        System.out.println("Current Account ID: " + currentAccountId);
-        // Print response (you can parse JSON with org.json or Jackson)
     }
   }
 }

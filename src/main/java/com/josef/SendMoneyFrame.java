@@ -6,6 +6,7 @@ import org.springframework.http.ResponseEntity;
 import javax.swing.*;
 import java.awt.*;
 
+import static com.josef.LoginFrame.First_name;
 import static com.josef.LoginFrame.currentUser_id;
 import static com.josef.MyUtils.*;
 import static josefdeempire.example.spring1.AccountController.currentAccountBalance;
@@ -46,7 +47,7 @@ public class SendMoneyFrame {
         sendFromPanel.setBackground(Color.cyan);
         sendFromPanel.setLayout(new FlowLayout());
         sendFromPanel.setPreferredSize(new Dimension(400, 30));
-        JLabel sendFromLabel = new JLabel("Hi, _ _ happy transacting!!");
+        JLabel sendFromLabel = new JLabel("Hi, "+ First_name +" happy transacting!!");
         sendFromLabel.setPreferredSize(new Dimension(200, 20));
         sendFromPanel.add(sendFromLabel);
 
